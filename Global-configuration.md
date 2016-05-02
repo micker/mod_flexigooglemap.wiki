@@ -11,9 +11,11 @@ here you can select
 ## Fixed categorie
 * You can display **all point** in categorie
 * **You can't use filter on map**
+![](http://update.com3elles.com/mod_flexigooglemap/flexigooglemap_globalconfig2.png)
 
 ## Current categorie
 * You can display **all point displayed in page**
 * **You can use filter on map*
+![](http://update.com3elles.com/mod_flexigooglemap/flexigooglemap_globalconfig.png)
 
 
