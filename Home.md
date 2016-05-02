@@ -2,6 +2,7 @@ Welcome to the mod_flexigooglemap wiki!
 
 Display an googlemap module with all marker (item) inside
 Using Flexicontent Address field
+![](http://update.com3elles.com/mod_flexigooglemap/flexigooglemap.png)
 
 # 2 specific mode to find point
 ## Fixed categorie
